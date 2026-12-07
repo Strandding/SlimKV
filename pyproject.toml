@@ -7,6 +7,7 @@ name = "slimkv"
 version = "0.1.0"
 description = "Joint token-feature KV cache compression with reconstruction-free Beacon attention"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = [
   "torch>=2.1",
