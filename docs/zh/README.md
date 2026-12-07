@@ -1,3 +1,5 @@
+> **官方仓库：**[ntuliuteam/SlimKV](https://github.com/ntuliuteam/SlimKV)。自 2026 年 12 月 7 日起，SlimKV 采用 [NTU 许可协议](../../LICENSE)，仅限非商业用途。
+
 <h1 align="center"><img src="../assets/slimkv-logo.svg" width="370" alt="SlimKV"></h1>
 
 <p align="center"><strong>SlimKV：联合 Token–Feature KV Cache 压缩与无需重建的 Beacon 注意力</strong></p>
