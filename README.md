@@ -1,3 +1,5 @@
+> **Official repository:** [ntuliuteam/SlimKV](https://github.com/ntuliuteam/SlimKV). From 7 December 2026, SlimKV is released under the [NTU license](LICENSE) for non-commercial use.
+
 <h1 align="center"><img src="docs/assets/slimkv-logo.svg" width="370" alt="SlimKV"></h1>
 
 <p align="center"><strong>SlimKV: Joint Token-Feature KV Cache Compression with Reconstruction-Free Beacon Attention</strong></p>
@@ -6,10 +8,10 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2610.02953"><img src="https://img.shields.io/badge/EMNLP%202026-Oral-8a2be2.svg" alt="EMNLP 2026 Oral"></a>
   <a href="https://arxiv.org/abs/2610.02953"><img src="https://img.shields.io/badge/arXiv-2610.02953-b31b1b.svg" alt="arXiv:2610.02953"></a>
-  <a href="https://github.com/Strandding/SlimKV"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&amp;logoColor=white" alt="Code on GitHub"></a>
+  <a href="https://github.com/ntuliuteam/SlimKV"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&amp;logoColor=white" alt="Code on GitHub"></a>
   <a href="https://huggingface.co/collections/Zihant0513/slimkv"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface" alt="Model checkpoints on Hugging Face"></a>
-  <a href="https://github.com/Strandding/SlimKV/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Strandding/SlimKV/ci.yml?branch=master&amp;label=CI" alt="GitHub Actions CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache License 2.0"></a>
+  <a href="https://github.com/ntuliuteam/SlimKV/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ntuliuteam/SlimKV/ci.yml?branch=master&amp;label=CI" alt="GitHub Actions CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-NTU%20(non--commercial)-blue.svg" alt="NTU license, non-commercial use"></a>
 </p>
 
 <p align="center">
@@ -85,7 +87,7 @@ Run all commands from the repository root in the same activated shell. The FA2 s
 ### 1. Install
 
 ```bash
-git clone https://github.com/Strandding/SlimKV.git
+git clone https://github.com/ntuliuteam/SlimKV.git
 cd SlimKV
 python3 -m venv .venv
 source .venv/bin/activate
@@ -371,4 +373,4 @@ The formal ACL Anthology record is not yet available. Use this provisional confe
 
 ## 📜 Acknowledgements and license
 
-SlimKV builds on [Activation Beacon](https://github.com/FlagOpen/FlagEmbedding/tree/master/research/Long_LLM/activation_beacon), Hugging Face Transformers and [FlashAttention](https://github.com/Dao-AILab/flash-attention). See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and licenses. Original SlimKV code is licensed under [Apache License 2.0](LICENSE). Third-party components retain their own copyrights and licenses. Model weights and datasets remain subject to their respective terms.
+SlimKV builds on [Activation Beacon](https://github.com/FlagOpen/FlagEmbedding/tree/master/research/Long_LLM/activation_beacon), Hugging Face Transformers and [FlashAttention](https://github.com/Dao-AILab/flash-attention). See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and licenses. Original SlimKV code is released under the [NTU license](LICENSE) for non-commercial use from 7 December 2026. Copies obtained before that date keep the license they were obtained under. Third-party components retain their own copyrights and licenses. Model weights and datasets remain subject to their respective terms.

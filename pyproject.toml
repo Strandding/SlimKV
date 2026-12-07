@@ -33,8 +33,8 @@ needle-judge = ["langchain", "langchain-openai"]
 tensor-parallel = ["tensor-parallel"]
 
 [project.urls]
-Repository = "https://github.com/Strandding/SlimKV"
-Issues = "https://github.com/Strandding/SlimKV/issues"
+Repository = "https://github.com/ntuliuteam/SlimKV"
+Issues = "https://github.com/ntuliuteam/SlimKV/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
