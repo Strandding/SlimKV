@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use SlimKV, cite the EMNLP 2026 paper listed below."
 type: software
-license: Apache-2.0
+license-url: "https://github.com/ntuliuteam/SlimKV/blob/master/LICENSE"
 title: "SlimKV: Joint Token-Feature KV Cache Compression with Reconstruction-Free Beacon Attention"
-repository-code: "https://github.com/Strandding/SlimKV"
+repository-code: "https://github.com/ntuliuteam/SlimKV"
 authors:
   - family-names: Teng
     given-names: Zihan

@@ -1,6 +1,6 @@
 # Third-party notices
 
-Original SlimKV code is licensed under [Apache License 2.0](LICENSE). The third-party components below retain their original copyright notices and licenses; the SlimKV license does not relicense them.
+Original SlimKV code is released under the [NTU license](LICENSE). The third-party components below retain their original copyright notices and licenses; the SlimKV license does not relicense them.
 
 | Component | Attribution and license record |
 |---|---|
@@ -9,6 +9,8 @@ Original SlimKV code is licensed under [Apache License 2.0](LICENSE). The third-
 | FastChat-derived chat templates | `slimkv/chat.py` retains its copied-from-FastChat attribution; [FastChat](https://github.com/lm-sys/FastChat) is Apache 2.0 |
 | Width-320 FA2 derivative | [FlashAttention v2.8.3](https://github.com/Dao-AILab/flash-attention/tree/v2.8.3); BSD 3-Clause text already in [LICENSE_FA2](kernels/fa2_decode/LICENSE_FA2), upstream [AUTHORS](kernels/fa2_decode/AUTHORS_FA2) retained |
 | External FA2/CUTLASS source used in builds | Cloned into ignored `.cache/` by the build guide; retain their original licenses if redistributed |
+
+License history: SlimKV was first published under Apache License 2.0. All versions from 7 December 2026 are released under the [NTU license](LICENSE).
 
 Bundled third-party license texts and copyright notices are preserved from the cited upstream projects. Model weights, base-model access conditions, and datasets have their own terms and are not bundled in this source repository.
 

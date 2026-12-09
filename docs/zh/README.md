@@ -1,3 +1,5 @@
+> **官方仓库：**[ntuliuteam/SlimKV](https://github.com/ntuliuteam/SlimKV)。自 2026 年 12 月 7 日起，SlimKV 采用 [NTU 许可协议](../../LICENSE)，仅限非商业用途。
+
 <h1 align="center"><img src="../assets/slimkv-logo.svg" width="370" alt="SlimKV"></h1>
 
 <p align="center"><strong>SlimKV：联合 Token–Feature KV Cache 压缩与无需重建的 Beacon 注意力</strong></p>
@@ -6,10 +8,10 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2610.02953"><img src="https://img.shields.io/badge/EMNLP%202026-Oral-8a2be2.svg" alt="EMNLP 2026 Oral"></a>
   <a href="https://arxiv.org/abs/2610.02953"><img src="https://img.shields.io/badge/arXiv-2610.02953-b31b1b.svg" alt="arXiv:2610.02953"></a>
-  <a href="https://github.com/Strandding/SlimKV"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&amp;logoColor=white" alt="Code on GitHub"></a>
+  <a href="https://github.com/ntuliuteam/SlimKV"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&amp;logoColor=white" alt="Code on GitHub"></a>
   <a href="https://huggingface.co/collections/Zihant0513/slimkv"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface" alt="Model checkpoints on Hugging Face"></a>
-  <a href="https://github.com/Strandding/SlimKV/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Strandding/SlimKV/ci.yml?branch=master&amp;label=CI" alt="GitHub Actions CI"></a>
-  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache License 2.0"></a>
+  <a href="https://github.com/ntuliuteam/SlimKV/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ntuliuteam/SlimKV/ci.yml?branch=master&amp;label=CI" alt="GitHub Actions CI"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-NTU%20(non--commercial)-blue.svg" alt="NTU license, non-commercial use"></a>
 </p>
 
 <p align="center">
@@ -85,7 +87,7 @@ Prefill 在原始特征维度计算 attention，将完成的窗口存为压缩 B
 ### 1. 安装
 
 ```bash
-git clone https://github.com/Strandding/SlimKV.git
+git clone https://github.com/ntuliuteam/SlimKV.git
 cd SlimKV
 python3 -m venv .venv
 source .venv/bin/activate
@@ -371,4 +373,4 @@ ACL Anthology 的正式论文记录尚未公开，以下使用临时会议引用
 
 ## 📜 致谢与许可
 
-SlimKV 基于 [Activation Beacon](https://github.com/FlagOpen/FlagEmbedding/tree/master/research/Long_LLM/activation_beacon)、Hugging Face Transformers 和 [FlashAttention](https://github.com/Dao-AILab/flash-attention)。归属和许可见[第三方声明](../../THIRD_PARTY_NOTICES.md)。SlimKV 原创代码采用 [Apache License 2.0](../../LICENSE)。第三方组件保留各自的版权与许可，模型权重和数据集遵循各自的授权条款。
+SlimKV 基于 [Activation Beacon](https://github.com/FlagOpen/FlagEmbedding/tree/master/research/Long_LLM/activation_beacon)、Hugging Face Transformers 和 [FlashAttention](https://github.com/Dao-AILab/flash-attention)。归属和许可见[第三方声明](../../THIRD_PARTY_NOTICES.md)。SlimKV 原创代码采用 [NTU 许可协议](../../LICENSE)，自 2026 年 12 月 7 日起生效，仅限非商业用途。此前已取得的副本仍适用取得时的许可。第三方组件保留各自的版权与许可，模型权重和数据集遵循各自的授权条款。

@@ -7,6 +7,7 @@ name = "slimkv"
 version = "0.1.0"
 description = "Joint token-feature KV cache compression with reconstruction-free Beacon attention"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = [
   "torch>=2.1",
@@ -33,8 +34,8 @@ needle-judge = ["langchain", "langchain-openai"]
 tensor-parallel = ["tensor-parallel"]
 
 [project.urls]
-Repository = "https://github.com/Strandding/SlimKV"
-Issues = "https://github.com/Strandding/SlimKV/issues"
+Repository = "https://github.com/ntuliuteam/SlimKV"
+Issues = "https://github.com/ntuliuteam/SlimKV/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
